@@ -3,7 +3,7 @@
 Users can login or register.
 
 # Home Screen
-![Homepage](https://github.com/pvinoda/app-tracking-system/assets/46294427/65998ff2-bfd6-4bc3-8bb7-acda35505737)
+![WhatsApp Image 2023-11-27 at 21 04 54](https://github.com/pvinoda/app-tracking-system/assets/46294427/89316fc6-3f8b-4ca7-8597-fb0193f2d4cb)
 Here the user gets to look at all the major functionalities present in the website. The user can add new columns (present on the right), can add new boards for different types of applications. Can add key skills (present on the left). 
 
 # Add New Boards
