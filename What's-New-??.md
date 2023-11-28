@@ -29,3 +29,5 @@ We introduce a new AI powered feature that will generate a score for each job ap
 We use BERT based transformers to compare two paragraphs, and generate a score. Cosine similarity is used to compare the distances between the two paragraphs.
 This feature helps the user to prioritise their job search, helps them see their chances for getting a job, and so on.
 
+![WhatsApp Image 2023-11-27 at 21 04 54 (4)](https://github.com/pvinoda/app-tracking-system/assets/46294427/8a11aed2-9ea9-42f0-bc15-8efa18912914)
+
