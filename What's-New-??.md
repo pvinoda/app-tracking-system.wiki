@@ -21,7 +21,7 @@ We have introduced badges that get added to the home page when the number of app
 
 
 
-# Add Key Skills and Generate Word Cloud 
+# Add Key Skills 
 Users can add key skills and generate word clouds that will help them analyse key words and most occurring terminologies in their resume. 
 
 # Profile Match
