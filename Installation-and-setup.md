@@ -1,7 +1,7 @@
 # Requirements:
-[Python](https://www.python.org/downloads/) (recommended >= 3.8)
-[pip](https://pip.pypa.io/en/stable/installation/) (Latest version 21.3 used as of 11/3)
-[npm](https://nodejs.org/en/) (Latest version 6.14.4 used as of 11/3)
+* [Python](https://www.python.org/downloads/) (recommended >= 3.8)
+* [pip](https://pip.pypa.io/en/stable/installation/) (Latest version 21.3 used as of 11/3)
+* [npm](https://nodejs.org/en/) (Latest version 6.14.4 used as of 11/3)
 
 ## Strongly Recommended:
 A terminal environment capable of handling bash scripts.
