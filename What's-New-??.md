@@ -4,13 +4,13 @@ Our aim was to transform the experience of the user from '_**a Simple Job Tracki
 # Gamified Experience
 We have introduced badges that get added to the home page when the number of applications cross a certain threshold. We also give badges when a person is referred and gets a job. This will encourage the user to apply consistently and compare his.her badges with peers to keep track of competition.
 ![prize-big-star](https://github.com/pvinoda/app-tracking-system/assets/46294427/87650d75-44bf-4777-aba8-71934ecab900)
-For Getting a Job
+## For Getting a Job
 ![prize-lever](https://github.com/pvinoda/app-tracking-system/assets/46294427/2dffcd21-7a92-4206-981e-c4cc9eff41d2)
-For getting a referral
+## For getting a referral
 ![prize-medal](https://github.com/pvinoda/app-tracking-system/assets/46294427/1746ecb4-77de-47ae-8449-61aa1e733508)
-For applying for the first company
+## For applying for the first company
 ![prize-star](https://github.com/pvinoda/app-tracking-system/assets/46294427/fe7064f3-5ae7-45d2-8421-7818f2b003c3)
-For crossing 100 applications
+## For crossing 100 applications
 
 
 
