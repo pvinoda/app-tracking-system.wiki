@@ -3,6 +3,9 @@ Our aim was to transform the experience of the user from '_**a Simple Job Tracki
 
 # Gamified Experience
 We have introduced badges that get added to the home page when the number of applications cross a certain threshold. We also give badges when a person is referred and gets a job. This will encourage the user to apply consistently and compare his.her badges with peers to keep track of competition.
+prize-big-star.svg
+
+
 
 # Add Key Skills and Generate Word Cloud 
 Users can add key skills and generate word clouds that will help them analyse key words and most occurring terminologies in their resume. 
